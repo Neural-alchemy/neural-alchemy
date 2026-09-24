@@ -13,18 +13,6 @@ We build production-grade tools designed for safety, clarity, and maintainabilit
 
 ---
 
-## Projects
-
-### OpenClay
-
-OpenClay
-
-Secure First → Execute Second
-
-Universal zero-trust execution framework for LLM agents.
-
-Repository: https://github.com/openclay-ai/openclay
-
 ---
 
 ### Prompt Injection Model
